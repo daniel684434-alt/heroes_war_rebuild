@@ -1,0 +1,442 @@
+{
+  "esquema": 1,
+  "contenedores_recibidos": 10,
+  "contenedores_unicos": 8,
+  "contenedores": [
+    {
+      "nombres": [
+        "HeroesWar_0.6.0_Instalador.zip"
+      ],
+      "sha256": "f0f4d8752c0a9506da416b044bdccd31cd93a2ebeaebac9db8d96e07944f5b67",
+      "bytes": 25189518,
+      "version_offline": null,
+      "entradas": 1,
+      "bytes_sin_comprimir": 25239931,
+      "formatos": {
+        "apk": 1
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Enemigos_Recuperados.zip"
+      ],
+      "sha256": "13d3745cac26859b73d299414b9a4380fb23323f18854c064e4b0a201ec29163",
+      "bytes": 10859456,
+      "version_offline": null,
+      "entradas": 138,
+      "bytes_sin_comprimir": 11084816,
+      "formatos": {
+        "csv": 4,
+        "json": 1,
+        "md": 1,
+        "ogg": 15,
+        "png": 117
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Offline_0.14.0.apk"
+      ],
+      "sha256": "918ac56509e11b13686e6781ea67a3fdd23f79200c2bb57735bbb2bc4e04c9e9",
+      "bytes": 38753520,
+      "version_offline": "0.14.0",
+      "entradas": 595,
+      "bytes_sin_comprimir": 39265356,
+      "formatos": {
+        "(otro)": 3,
+        "arsc": 1,
+        "css": 6,
+        "dex": 1,
+        "html": 1,
+        "js": 9,
+        "ogg": 14,
+        "png": 559,
+        "xml": 1
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Offline_0.15.0 (1).apk",
+        "HeroesWar_Offline_0.15.0.apk"
+      ],
+      "sha256": "685bf649dcd7496d53ef87f6dbe171ff2e3682f31c382592b0943d9900a53547",
+      "bytes": 43177942,
+      "version_offline": "0.15.0",
+      "entradas": 604,
+      "bytes_sin_comprimir": 43769700,
+      "formatos": {
+        "(otro)": 3,
+        "arsc": 1,
+        "css": 7,
+        "dex": 1,
+        "html": 1,
+        "js": 11,
+        "ogg": 14,
+        "png": 565,
+        "xml": 1
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Offline_0.21.0.apk"
+      ],
+      "sha256": "af28fc33f3113f97da48499cacccdcf834f8fa326d776af3bb857fc84d7eb649",
+      "bytes": 88986195,
+      "version_offline": "0.21.0",
+      "entradas": 728,
+      "bytes_sin_comprimir": 91452888,
+      "formatos": {
+        "(otro)": 3,
+        "arsc": 1,
+        "css": 13,
+        "dex": 1,
+        "html": 1,
+        "js": 21,
+        "ogg": 14,
+        "png": 671,
+        "txt": 1,
+        "woff": 1,
+        "xml": 1
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Offline_0.6.0.apk"
+      ],
+      "sha256": "626b7cc723dbb0e5e9727234e1f3b9a028d010829125f6562602d6eb1f22222d",
+      "bytes": 25239931,
+      "version_offline": "0.6.0",
+      "entradas": 488,
+      "bytes_sin_comprimir": 25435949,
+      "formatos": {
+        "(otro)": 3,
+        "arsc": 1,
+        "css": 1,
+        "dex": 1,
+        "html": 1,
+        "js": 5,
+        "ogg": 14,
+        "png": 461,
+        "xml": 1
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": []
+    },
+    {
+      "nombres": [
+        "HeroesWar_Offline_Proyecto_Completo (1).zip",
+        "HeroesWar_Offline_Proyecto_Completo.zip"
+      ],
+      "sha256": "1b89bee680fa86d702437b85101a8242da58f6490fba5bb0e3d38f65439559ec",
+      "bytes": 111036989,
+      "version_offline": null,
+      "entradas": 941,
+      "bytes_sin_comprimir": 116404674,
+      "formatos": {
+        "(firma o configuracion privada)": 2,
+        "(otro)": 1,
+        "apk": 1,
+        "cjs": 19,
+        "css": 7,
+        "csv": 8,
+        "html": 1,
+        "java": 1,
+        "js": 11,
+        "json": 236,
+        "md": 5,
+        "ogg": 14,
+        "png": 611,
+        "py": 22,
+        "xml": 2
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": [
+        {
+          "nombre": "habilidades_documentadas.csv",
+          "sha256": "e7fb24af08c84a85e931a6fd8ef2857dc9a876de539b6f584c7c2f1329a76545",
+          "filas": 114,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "skill": 0,
+            "mp_cost": 0,
+            "target": 16,
+            "incomplete": 0,
+            "mechanic": 0,
+            "source": 0
+          }
+        },
+        {
+          "nombre": "habilidades_niveles.csv",
+          "sha256": "ddbf168c7beb9190d04cf2878ff9e7927f635e734725af58598e558e17c97ac1",
+          "filas": 2100,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "skill": 0,
+            "level": 0,
+            "parameter": 24,
+            "known_value": 1422,
+            "published_cell": 1422,
+            "source_revision": 0,
+            "source": 0
+          }
+        },
+        {
+          "nombre": "heroes_estadisticas.csv",
+          "sha256": "fad965190c51621c52af1ee115b515f395ac42f51c077904f3a9c264af7e00bb",
+          "filas": 190,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "stat": 0,
+            "level1": 0,
+            "gain_per_level": 38,
+            "level45_detail": 3,
+            "level45_comparison": 0,
+            "revision_date": 0,
+            "source": 0
+          }
+        }
+      ]
+    },
+    {
+      "nombres": [
+        "HeroesWar_Recuperacion_Datos_v09.zip"
+      ],
+      "sha256": "6233997921475da7f21af1c2e201d1e6c3f31f202c9b531f488f948e81333f9f",
+      "bytes": 33002652,
+      "version_offline": null,
+      "entradas": 2410,
+      "bytes_sin_comprimir": 34128105,
+      "formatos": {
+        "7z": 1,
+        "csv": 4,
+        "json": 8,
+        "md": 1,
+        "png": 2394,
+        "py": 2
+      },
+      "grupos_con_cuatro_indicios_de_recurso": 0,
+      "grupos_con_indicios_incompletos": 0,
+      "indicadores_de_tabla_de_texto": 0,
+      "tablas": [
+        {
+          "nombre": "habilidades_documentadas.csv",
+          "sha256": "e7fb24af08c84a85e931a6fd8ef2857dc9a876de539b6f584c7c2f1329a76545",
+          "filas": 114,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "skill": 0,
+            "mp_cost": 0,
+            "target": 16,
+            "incomplete": 0,
+            "mechanic": 0,
+            "source": 0
+          }
+        },
+        {
+          "nombre": "habilidades_niveles.csv",
+          "sha256": "ddbf168c7beb9190d04cf2878ff9e7927f635e734725af58598e558e17c97ac1",
+          "filas": 2100,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "skill": 0,
+            "level": 0,
+            "parameter": 24,
+            "known_value": 1422,
+            "published_cell": 1422,
+            "source_revision": 0,
+            "source": 0
+          }
+        },
+        {
+          "nombre": "heroes_estadisticas.csv",
+          "sha256": "fad965190c51621c52af1ee115b515f395ac42f51c077904f3a9c264af7e00bb",
+          "filas": 190,
+          "ausentes_por_columna": {
+            "hero": 0,
+            "stat": 0,
+            "level1": 0,
+            "gain_per_level": 38,
+            "level45_detail": 3,
+            "level45_comparison": 0,
+            "revision_date": 0,
+            "source": 0
+          }
+        }
+      ]
+    }
+  ],
+  "comparaciones_apk_offline": [
+    {
+      "desde": "0.6.0",
+      "desde_sha256": "626b7cc723dbb0e5e9727234e1f3b9a028d010829125f6562602d6eb1f22222d",
+      "hasta": "0.14.0",
+      "hasta_sha256": "918ac56509e11b13686e6781ea67a3fdd23f79200c2bb57735bbb2bc4e04c9e9",
+      "entradas": {
+        "nuevas": 107,
+        "retiradas": 0,
+        "modificadas": 11,
+        "identicas": 477
+      },
+      "rutas_nuevas_con_contenido_previo": 21,
+      "huellas_nuevas_distintas_en_rutas_nuevas": 86,
+      "por_formato": {
+        "xml": {
+          "modificadas": 1
+        },
+        "js": {
+          "modificadas": 4,
+          "nuevas": 4,
+          "identicas": 1
+        },
+        "png": {
+          "identicas": 459,
+          "nuevas": 98,
+          "modificadas": 2
+        },
+        "ogg": {
+          "identicas": 14
+        },
+        "css": {
+          "nuevas": 5,
+          "identicas": 1
+        },
+        "html": {
+          "modificadas": 1
+        },
+        "dex": {
+          "identicas": 1
+        },
+        "(otro)": {
+          "modificadas": 3
+        },
+        "arsc": {
+          "identicas": 1
+        }
+      }
+    },
+    {
+      "desde": "0.14.0",
+      "desde_sha256": "918ac56509e11b13686e6781ea67a3fdd23f79200c2bb57735bbb2bc4e04c9e9",
+      "hasta": "0.15.0",
+      "hasta_sha256": "685bf649dcd7496d53ef87f6dbe171ff2e3682f31c382592b0943d9900a53547",
+      "entradas": {
+        "nuevas": 9,
+        "retiradas": 0,
+        "modificadas": 13,
+        "identicas": 582
+      },
+      "rutas_nuevas_con_contenido_previo": 4,
+      "huellas_nuevas_distintas_en_rutas_nuevas": 5,
+      "por_formato": {
+        "xml": {
+          "modificadas": 1
+        },
+        "js": {
+          "modificadas": 8,
+          "identicas": 1,
+          "nuevas": 2
+        },
+        "png": {
+          "identicas": 559,
+          "nuevas": 6
+        },
+        "ogg": {
+          "identicas": 14
+        },
+        "css": {
+          "identicas": 6,
+          "nuevas": 1
+        },
+        "html": {
+          "modificadas": 1
+        },
+        "dex": {
+          "identicas": 1
+        },
+        "(otro)": {
+          "modificadas": 3
+        },
+        "arsc": {
+          "identicas": 1
+        }
+      }
+    },
+    {
+      "desde": "0.15.0",
+      "desde_sha256": "685bf649dcd7496d53ef87f6dbe171ff2e3682f31c382592b0943d9900a53547",
+      "hasta": "0.21.0",
+      "hasta_sha256": "af28fc33f3113f97da48499cacccdcf834f8fa326d776af3bb857fc84d7eb649",
+      "entradas": {
+        "nuevas": 124,
+        "retiradas": 0,
+        "modificadas": 14,
+        "identicas": 590
+      },
+      "rutas_nuevas_con_contenido_previo": 0,
+      "huellas_nuevas_distintas_en_rutas_nuevas": 124,
+      "por_formato": {
+        "xml": {
+          "modificadas": 1
+        },
+        "js": {
+          "nuevas": 10,
+          "modificadas": 9,
+          "identicas": 2
+        },
+        "css": {
+          "nuevas": 6,
+          "identicas": 7
+        },
+        "png": {
+          "identicas": 565,
+          "nuevas": 106
+        },
+        "ogg": {
+          "identicas": 14
+        },
+        "woff": {
+          "nuevas": 1
+        },
+        "txt": {
+          "nuevas": 1
+        },
+        "html": {
+          "modificadas": 1
+        },
+        "dex": {
+          "identicas": 1
+        },
+        "(otro)": {
+          "modificadas": 3
+        },
+        "arsc": {
+          "identicas": 1
+        }
+      }
+    }
+  ]
+}
