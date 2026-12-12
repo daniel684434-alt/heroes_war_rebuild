@@ -4,11 +4,11 @@ Herramienta para examinar respaldos locales de Heroes War. Calcula huellas SHA-2
 
 ## Empezar en Windows
 
-Necesitas PowerShell 7 (`pwsh`), Git con acceso al repositorio privado y los respaldos que quieras revisar. El análisis funciona sin conexión una vez que tienes el script y los archivos.
+Necesitas PowerShell 7 (`pwsh`), Git y los respaldos que quieras revisar. El análisis funciona sin conexión una vez que tienes el script y los archivos. Para subir cambios, usa una cuenta con permisos de escritura en GitHub.
 
 ```powershell
-git clone https://github.com/daniel684434-alt/heroes-war-datos.git
-Set-Location .\heroes-war-datos
+git clone https://github.com/daniel684434-alt/heroes_war_rebuild.git
+Set-Location .\heroes_war_rebuild
 ```
 
 Desde la raíz del repositorio, pasa al script las rutas de tus archivos. Sustituye las rutas del ejemplo por las de tus copias.
@@ -63,7 +63,7 @@ $informe.comparaciones_apk_offline | ForEach-Object {
 
 ## Resultados de referencia
 
-El inventario inicial del 11 de diciembre de 2026 cubre diez archivos y ocho contenedores únicos. Coinciden por SHA-256 las dos copias del ZIP fuente y las dos del APK 0.15.0. [Consultar el inventario inicial](https://github.com/daniel684434-alt/heroes-war-datos/blob/f0d1c02a266bafb3d8e082f054366d7fe5439d8a/datos/inventario.json).
+El inventario inicial del 11 de diciembre de 2026 cubre diez archivos y ocho contenedores únicos. Coinciden por SHA-256 las dos copias del ZIP fuente y las dos del APK 0.15.0. [Consultar el inventario inicial](https://github.com/daniel684434-alt/heroes_war_rebuild/blob/f0d1c02a266bafb3d8e082f054366d7fe5439d8a/datos/inventario.json).
 
 | APK anterior | APK posterior | Entradas nuevas | Retiradas | Modificadas | Idénticas |
 | --- | --- | ---: | ---: | ---: | ---: |
